@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPortal - Learn • Grow • Excel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Login Page -->
+    <div id="loginPage" class="login-container">
+        <div class="login-card">
+            <div class="logo-section">
+                <div class="logo">🎓</div>
+                <div class="brand-name">EduPortal</div>
+                <div class="tagline">Learn • Grow • Excel</div>
+            </div>
+
+            <div class="welcome-text">
+                <h2 class="welcome-title">Welcome to EduPortal</h2>
+                <p class="welcome-subtitle">Access your learning journey for Classes 8-10</p>
+            </div>
+
+            <!-- User Type Tabs -->
+            <div class="tab-container">
+                <button class="tab-button active" data-type="student">👤 Student</button>
+                <button class="tab-button" data-type="admin">👨‍💼 Admin</button>
+            </div>
+
+            <!-- Login/Register Tabs -->
+            <div id="studentTabs" class="tab-container">
+                <button class="tab-button active" data-action="login">Login</button>
+                <button class="tab-button" data-action="register">Register</button>
+            </div>
+
+            <!-- Student Login Form -->
+            <form id="studentLoginForm" class="login-form">
+                <div class="form-group">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-input" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Password</label>
+                    <div class="password-field">
+                        <input type="password" class="form-input" placeholder="Enter your password" required>
+                        <span class="password-toggle">👁️</span>
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary">Sign In</button>
+            </form>
+
+            <!-- Student Register Form -->
+            <form id="studentRegisterForm" class="login-form hidden">
+                <div class="form-group">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" class="form-input" placeholder="Enter your full name" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-input" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Class</label>
+                    <select class="form-select" required>
+                        <option value="">Select your class</option>
+                        <option value="8">Class 8</option>
+                        <option value="9">Class 9</option>
+                        <option value="10">Class 10</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Password</label>
+                    <div class="password-field">
+                        <input type="password" class="form-input" placeholder="Create a password" required>
+                        <span class="password-toggle">👁️</span>
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary">Create Account</button>
+            </form>
+
+            <!-- Admin Login Form -->
+            <form id="adminLoginForm" class="login-form hidden">
+                <div class="form-group">
+                    <label class="form-label">Admin Email</label>
+                    <input type="email" class="form-input" placeholder="Enter admin email" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Password</label>
+                    <div class="password-field">
+                        <input type="password" class="form-input" placeholder="Enter admin password" required>
+                        <span class="password-toggle">👁️</span>
+                    </div>
+                </div>
+                <button type="submit" class="btn-primary">Admin Sign In</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Student Dashboard -->
+    <div id="studentDashboard" class="dashboard hidden">
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-title">Learning</div>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active">
+                    <span class="nav-icon">📊</span>
+                    Dashboard
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">🎥</span>
+                    My Videos
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">📚</span>
+                    Subjects
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">⚙️</span>
+                    Settings
+                </a>
+            </nav>
+        </div>
+
+        <div class="main-content">
+            <header class="header">
+                <div class="header-brand">
+                    <div class="header-logo">🎓</div>
+                    <div class="header-text">
+                        <h1>EduPortal</h1>
+                        <p>Learn • Grow • Excel</p>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="toggle-theme">🌙</button>
+                    <div class="user-info">
+                        <div class="user-avatar">SJ</div>
+                        <div class="user-details">
+                            <h3>Sarah Johnson</h3>
+                            <p>Class 9</p>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <main class="dashboard-content">
+                <div class="dashboard-header">
+                    <h1 class="dashboard-title">Welcome back, Sarah Johnson!</h1>
+                    <p class="dashboard-subtitle">Continue your learning journey for Class 9</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-value">6</div>
+                        <div class="stat-label">Total Videos</div>
+                        <div class="stat-sublabel">Available for Class 9</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" style="color: #68d391;">2</div>
+                        <div class="stat-label">Completed</div>
+                        <div class="stat-sublabel">33% progress</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">12.5h</div>
+                        <div class="stat-label">Watch Time</div>
+                        <div class="stat-sublabel">This month</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value" style="color: #4299e1;">7</div>
+                        <div class="stat-label">Learning Streak</div>
+                        <div class="stat-sublabel">Days in a row</div>
+                    </div>
+                </div>
+
+                <div class="search-section">
+                    <input type="text" class="search-input" placeholder="🔍 Search videos...">
+                    <select class="filter-select">
+                        <option>All Subjects</option>
+                        <option>Mathematics</option>
+                        <option>Science</option>
+                        <option>History</option>
+                    </select>
+                </div>
+
+                <h2 class="section-title">
+                    All Videos
+                    <span class="section-count">6 videos</span>
+                </h2>
+
+                <div class="video-grid">
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <div class="play-icon">▶️</div>
+                            <div class="video-duration">24:15</div>
+                            <div class="completion-badge">✓</div>
+                        </div>
+                        <div class="video-info">
+                            <div class="video-subject">Mathematics</div>
+                            <h3 class="video-title">Introduction to Algebra - Linear Equations</h3>
+                            <p class="video-description">Learn the fundamentals of algebra and solve linear equations step by step.</p>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <div class="play-icon">▶️</div>
+                            <div class="video-duration">31:42</div>
+                        </div>
+                        <div class="video-info">
+                            <div class="video-subject">Science</div>
+                            <h3 class="video-title">Photosynthesis and Plant Biology</h3>
+                            <p class="video-description">Explore how plants make their food and the importance of photosynthesis.</p>
+                        </div>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <div class="play-icon">▶️</div>
+                            <div class="video-duration">28:30</div>
+                        </div>
+                        <div class="video-info">
+                            <div class="video-subject">History</div>
+                            <h3 class="video-title">The French Revolution - Causes and Effects</h3>
+                            <p class="video-description">Understand the major events and impact of the French Revolution.</p>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div id="adminDashboard" class="dashboard hidden">
+        <div class="sidebar">
+            <div class="sidebar-header">
+                <div class="sidebar-title">Administration</div>
+            </div>
+            <nav class="nav-menu">
+                <a href="#" class="nav-item active">
+                    <span class="nav-icon">📊</span>
+                    Dashboard
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">⬆️</span>
+                    Upload Videos
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">🎥</span>
+                    Manage Videos
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">👥</span>
+                    Students
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">📈</span>
+                    Analytics
+                </a>
+                <a href="#" class="nav-item">
+                    <span class="nav-icon">⚙️</span>
+                    Settings
+                </a>
+            </nav>
+        </div>
+
+        <div class="main-content">
+            <header class="header">
+                <div class="header-brand">
+                    <div class="header-logo">🎓</div>
+                    <div class="header-text">
+                        <h1>EduPortal</h1>
+                        <p>Learn • Grow • Excel</p>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <a href="#" class="btn-upload">➕ Upload Video</a>
+                    <button class="toggle-theme">🌙</button>
+                    <div class="user-info">
+                        <div class="user-avatar">DS</div>
+                        <div class="user-details">
+                            <h3>Dr. Smith</h3>
+                            <p>Admin</p>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <main class="dashboard-content">
+                <div class="dashboard-header">
+                    <h1 class="dashboard-title">Admin Dashboard</h1>
+                    <p class="dashboard-subtitle">Welcome back, Dr. Smith. Manage your educational content.</p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-value">4</div>
+                        <div class="stat-label">Total Videos</div>
+                        <div class="stat-sublabel">3 published</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">591</div>
+                        <div class="stat-label">Total Views</div>
+                        <div class="stat-sublabel">Across all videos</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">248</div>
+                        <div class="stat-label">Active Students</div>
+                        <div class="stat-sublabel">Registered users</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">6</div>
+                        <div class="stat-label">Subjects</div>
+                        <div class="stat-sublabel">Available courses</div>
+                    </div>
+                </div>
+
+                <div class="search-section">
+                    <input type="text" class="search-input" placeholder="🔍 Search videos...">
+                </div>
+
+                <div class="admin-table">
+                    <div class="table-header">
+                        <h2 class="table-title">Manage Videos</h2>
+                        <p class="table-subtitle">View and manage all uploaded educational content</p>
+                    </div>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Title</th>
+                                <th>Subject</th>
+                                <th>Class</th>
+                                <th>Duration</th>
+                                <th>Views</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Introduction to Algebra - Linear Equations</td>
+                                <td>Mathematics</td>
+                                <td>Class 9</td>
+                                <td>24:15</td>
+                                <td>145</td>
+                                <td><span class="status-badge status-published">published</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <a href="#" class="btn-edit">✏️ Edit</a>
+                                        <a href="#" class="btn-delete">🗑️ Delete</a>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>Photosynthesis and Plant Biology</td>
+                                <td>Science</td>
+                                <td>Class 8</td>
+                                <td>31:42</td>
+                                <td>203</td>
+                                <td><span class="status-badge status-published">published</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <a href="#" class="btn-edit">✏️ Edit</a>
+                                        <a href="#" class="btn-delete">🗑️ Delete</a>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>The French Revolution - Causes and Effects</td>
+                                <td>History</td>
+                                <td>Class 9</td>
+                                <td>28:30</td>
+                                <td>89</td>
+                                <td><span class="status-badge status-published">published</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <a href="#" class="btn-edit">✏️ Edit</a>
+                                        <a href="#" class="btn-delete">🗑️ Delete</a>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    
+</body>
+<script src="script.js"></script>
+</html>
